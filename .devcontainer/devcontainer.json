@@ -1,0 +1,11 @@
+{
+  "name": "AIコースの作業場",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "onCreateCommand": "mkdir -p ~/.codex ~/.claude",
+  "customizations": {
+    "vscode": {
+      "extensions": ["openai.chatgpt", "anthropic.claude-code", "MS-CEINTL.vscode-language-pack-ja"],
+      "settings": { "workbench.secondarySideBar.defaultVisibility": "hidden", "files.autoSave": "afterDelay" }
+    }
+  }
+}
